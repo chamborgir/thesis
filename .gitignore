@@ -1,0 +1,6 @@
+gym-so100-c/
+mujoco_menagerie/
+__pycache__/
+*.pyc
+.env/
+.venv/
